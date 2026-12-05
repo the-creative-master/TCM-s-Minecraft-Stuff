@@ -15,11 +15,11 @@ css/styles.css    styling
 assets/fonts/     bundled fonts
 ```
 
-No build step, no JavaScript — just open `index.html`.
+No build step, no JavaScript, no CI — static files served straight from a branch.
 
-## Deploying
+## Hosting
 
-GitHub → **Settings → Pages → Source: GitHub Actions**; the `Deploy site`
-workflow publishes the repo root on every push.
+This is a plain static site. Serve the repository root from any branch with any
+static host / Pages "deploy from a branch" setup — there is nothing to build.
 
 Not affiliated with Mojang or Microsoft.
