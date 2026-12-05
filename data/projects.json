@@ -18,8 +18,13 @@
       "tagline": "20 wands. One insane crafting chain. Zero chill.",
       "blurb": "A survival magic mod that adds 20 craftable wands — TNT, withers, ender dragons, lightning. Every wand has to be earned through a full progression chain first.",
       "version": "1.0.0",
-      "mc": ["26.3"],
-      "loaders": ["Fabric", "NeoForge"],
+      "mc": [
+        "26.3"
+      ],
+      "loaders": [
+        "Fabric",
+        "NeoForge"
+      ],
       "size": "99.6 KB",
       "downloads": 5,
       "released": "2026-12-03",
@@ -35,11 +40,25 @@
         "cover": "https://media.forgecdn.net/avatars/2265/892/639318998673948569.png",
         "gallery": []
       },
-      "tags": ["Magic", "Technology", "Survival", "Wands"],
+      "tags": [
+        "Magic",
+        "Technology",
+        "Survival",
+        "Wands"
+      ],
       "highlights": [
-        { "label": "20 wands", "text": "TNT, wither, dragon and utility families." },
-        { "label": "One jar", "text": "Fabric and NeoForge on Minecraft 26.3." },
-        { "label": "Progression", "text": "Wand Core chain before your first wand." }
+        {
+          "label": "20 wands",
+          "text": "TNT, wither, dragon and utility families."
+        },
+        {
+          "label": "One jar",
+          "text": "Fabric and NeoForge on Minecraft 26.3."
+        },
+        {
+          "label": "Progression",
+          "text": "Wand Core chain before your first wand."
+        }
       ],
       "sections": [
         {
@@ -63,10 +82,22 @@
         {
           "title": "Wand families",
           "groups": [
-            { "name": "TNT", "text": "TNT Wand, Mega TNT, TNT Cannon, TNT Rain, Nuke, Creeper, Meteor." },
-            { "name": "Wither", "text": "Wither Wand, Wither Summoner, Wither Storm, Wither Army, Decay." },
-            { "name": "Ender Dragon", "text": "Dragon Wand, Dragon Summoner, Dragon Dash, End Crystal, Ender Army, Void." },
-            { "name": "Other", "text": "Thunder Wand and Fire Breath Wand." }
+            {
+              "name": "TNT",
+              "text": "TNT Wand, Mega TNT, TNT Cannon, TNT Rain, Nuke, Creeper, Meteor."
+            },
+            {
+              "name": "Wither",
+              "text": "Wither Wand, Wither Summoner, Wither Storm, Wither Army, Decay."
+            },
+            {
+              "name": "Ender Dragon",
+              "text": "Dragon Wand, Dragon Summoner, Dragon Dash, End Crystal, Ender Army, Void."
+            },
+            {
+              "name": "Other",
+              "text": "Thunder Wand and Fire Breath Wand."
+            }
           ]
         },
         {
@@ -88,9 +119,14 @@
           "size": "99.6 KB",
           "uploaded": "2026-12-03",
           "downloads": 5,
-          "mc": ["26.3"],
-          "loaders": ["Fabric", "NeoForge"],
-          "cdn": "https://mediafilez.forgecdn.net/files/1000/928/Wands-1.0.0.jar",
+          "mc": [
+            "26.3"
+          ],
+          "loaders": [
+            "Fabric",
+            "NeoForge"
+          ],
+          "cdn": "https://mediafilez.forgecdn.net/files/1000/9286/Wands-1.0.0.jar",
           "page": "https://www.curseforge.com/minecraft/mc-mods/magik-wands/download/10009286",
           "notes": "Universal jar — install on Fabric or NeoForge."
         }
@@ -104,9 +140,13 @@
       "name": "Sonnet Shaders",
       "tagline": "Vanilla-style, but make it gorgeous.",
       "blurb": "A lightweight Iris shader pack with real dynamic shadows, clear reflective water and warm lighting — while the vanilla sky and clouds stay exactly as you remember them.",
-      "version": "3.0",
-      "mc": ["26.3"],
-      "loaders": ["Iris"],
+      "version": "Latest",
+      "mc": [
+        "26.3"
+      ],
+      "loaders": [
+        "Iris"
+      ],
       "size": "40.0 KB",
       "downloads": 101,
       "released": "2026-11-14",
@@ -135,11 +175,25 @@
           }
         ]
       },
-      "tags": ["Vanilla", "Iris", "Performance-friendly", "AI-generated"],
+      "tags": [
+        "Vanilla",
+        "Iris",
+        "Performance-friendly",
+        "AI-generated"
+      ],
       "highlights": [
-        { "label": "Real shadows", "text": "Crisp, dynamic shadows that follow the sun and moon." },
-        { "label": "Liquid overhaul", "text": "Translucent water with natural flow and reflections." },
-        { "label": "Vanilla sky", "text": "The iconic sky and clouds are left untouched." }
+        {
+          "label": "Real shadows",
+          "text": "Crisp, dynamic shadows that follow the sun and moon."
+        },
+        {
+          "label": "Liquid overhaul",
+          "text": "Translucent water with natural flow and reflections."
+        },
+        {
+          "label": "Vanilla sky",
+          "text": "The iconic sky and clouds are left untouched."
+        }
       ],
       "sections": [
         {
@@ -172,8 +226,12 @@
           "size": "40.0 KB",
           "uploaded": "2026-11-14",
           "downloads": 37,
-          "mc": ["26.3"],
-          "loaders": ["Iris"],
+          "mc": [
+            "26.3"
+          ],
+          "loaders": [
+            "Iris"
+          ],
           "cdn": "https://mediafilez.forgecdn.net/files/9607/180/_Sonnetshaders_.zip",
           "page": "https://www.curseforge.com/minecraft/shaders/sonnet-shaders/download/9607180",
           "notes": "Drop the zip straight into your shaderpacks folder."
@@ -186,8 +244,12 @@
           "size": "29.8 KB",
           "uploaded": "2026-10-25",
           "downloads": 31,
-          "mc": ["26.3"],
-          "loaders": ["Iris"],
+          "mc": [
+            "26.3"
+          ],
+          "loaders": [
+            "Iris"
+          ],
           "cdn": "https://mediafilez.forgecdn.net/files/9320/914/SonnetShaders-1.2.zip",
           "page": "https://www.curseforge.com/minecraft/shaders/sonnet-shaders/download/9320914"
         },
@@ -199,8 +261,12 @@
           "size": "40.4 KB",
           "uploaded": "2026-10-18",
           "downloads": 20,
-          "mc": ["26.3"],
-          "loaders": ["Iris"],
+          "mc": [
+            "26.3"
+          ],
+          "loaders": [
+            "Iris"
+          ],
           "cdn": "https://mediafilez.forgecdn.net/files/9239/323/SonnetShadersv1.1.zip",
           "page": "https://www.curseforge.com/minecraft/shaders/sonnet-shaders/download/9239323"
         },
@@ -212,8 +278,12 @@
           "size": "38.4 KB",
           "uploaded": "2026-10-14",
           "downloads": 13,
-          "mc": ["26.3"],
-          "loaders": ["Iris"],
+          "mc": [
+            "26.3"
+          ],
+          "loaders": [
+            "Iris"
+          ],
           "cdn": "https://mediafilez.forgecdn.net/files/9171/460/SonnetShaders.zip",
           "page": "https://www.curseforge.com/minecraft/shaders/sonnet-shaders/download/9171460"
         }
