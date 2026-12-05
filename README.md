@@ -1,67 +1,25 @@
 # TCM's Minecraft Stuff
 
-A tiny downloads site for my Minecraft mods and shaders — **Magik Wands**
-(Fabric + NeoForge) and **Sonnet Shaders** (Iris), plus links straight to
-CurseForge.
+A single page showing my Minecraft projects, with links straight to CurseForge:
 
-Plain HTML/CSS/JS. No build step, no framework, no tracking.
+- **Magik Wands** — Fabric + NeoForge mod for Minecraft 26.3
+- **Sonnet Shaders** — Iris shader pack
 
-## Run it locally
+CurseForge: <https://www.curseforge.com/members/the_creative_master/projects>
 
-```bash
-python3 -m http.server 8000
-# open http://localhost:8000
-```
-
-A static server is required — opening `index.html` with `file://` blocks the
-JSON fetch.
-
-## How it's put together
+## Files
 
 ```
-index.html                     the whole page
-css/styles.css                 styling (fonts are bundled in assets/fonts)
-js/app.js                      renders project cards + the downloads table
-data/projects.json             project & file metadata (single source of truth)
-scripts/sync-curseforge.mjs    pulls fresh data/files from the CurseForge API
-.github/workflows/             Pages deploy + weekly CurseForge sync
+index.html        the page (all content lives here)
+css/styles.css    styling
+assets/fonts/     bundled fonts
 ```
 
-Project artwork and screenshots are loaded straight from the official
-CurseForge CDN (`media.forgecdn.net`), so they always match the project pages.
-
-## Downloads
-
-Every download button points at the **official CurseForge-hosted file**, so
-files are always the real, current release once that file is referenced.
-
-If the `mods` GitHub Release exists (see below), `js/app.js` automatically
-switches every button to the copy hosted in this repo's Releases instead — one
-click, no CurseForge ad page in between.
-
-## Refreshing the data / mirroring files
-
-`.github/workflows/sync-mods.yml` runs weekly (or on demand):
-
-1. validates the CurseForge API key,
-2. re-reads both projects and rewrites `data/projects.json`,
-3. downloads each release file and attaches it to a `mods` GitHub Release,
-4. redeploys GitHub Pages if anything changed.
-
-Enable it by adding a repository secret:
-
-| Secret                | Where to get it                              |
-| --------------------- | -------------------------------------------- |
-| `CURSEFORGE_API_KEY`  | <https://console.curseforge.com/> (free key) |
-
-GitHub hosts the mirror because CurseForge's CDN refuses datacenter IPs; the
-runners are allowed through.
+No build step, no JavaScript — just open `index.html`.
 
 ## Deploying
 
-Push to `main` (or run the **Deploy site** workflow manually). One-time setup:
-**Settings → Pages → Source: GitHub Actions**.
-
-Projects on CurseForge: <https://www.curseforge.com/members/the_creative_master/projects>
+GitHub → **Settings → Pages → Source: GitHub Actions**; the `Deploy site`
+workflow publishes the repo root on every push.
 
 Not affiliated with Mojang or Microsoft.

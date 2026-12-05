@@ -3,12 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>TCM's Minecraft Stuff — Mods &amp; shaders by the_creative_master</title>
-  <meta name="description" content="Download Magik Wands and Sonnet Shaders — made by the_creative_master. Universal Fabric + NeoForge jars and an Iris shader pack for Minecraft 26.3." />
+  <title>the_creative_master — Minecraft mods</title>
+  <meta name="description" content="Magik Wands and Sonnet Shaders, by the_creative_master. Download either from CurseForge." />
   <meta name="theme-color" content="#0a0916" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="TCM's Minecraft Stuff" />
-  <meta property="og:description" content="Magik Wands and Sonnet Shaders — free downloads, plus links to CurseForge." />
+  <meta property="og:title" content="the_creative_master — Minecraft mods" />
+  <meta property="og:description" content="Magik Wands and Sonnet Shaders. Download either from CurseForge." />
   <meta property="og:image" content="https://media.forgecdn.net/attachments/2061/649/2026-10-16_09-11-33-png.png" />
   <link rel="icon" type="image/png" href="https://media.forgecdn.net/avatars/thumbnails/2265/892/256/256/639318998673948569.png" />
   <link rel="preload" href="assets/fonts/pixelify-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
@@ -16,261 +15,87 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <canvas class="stars" aria-hidden="true"></canvas>
-
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="TCM's Minecraft Stuff — home">
-        <span class="brand-cube" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 2.3 6.6 3.7L12 11.7 5.4 8 12 4.3ZM5 9.8l6 3.4v6.5l-6-3.3V9.8Zm8 9.9v-6.5l6-3.4v6.6l-6 3.3Z"/></svg>
-        </span>
-        <span class="brand-name">TCM's <em>Minecraft</em> Stuff</span>
-      </a>
-      <nav class="nav-links" aria-label="Sections">
-        <a href="#projects">Projects</a>
-        <a href="#gallery">Screenshots</a>
-        <a href="#downloads">Downloads</a>
-        <a href="#install">How to install</a>
-        <a href="#elsewhere">Elsewhere</a>
-      </nav>
-      <a class="btn ghost small" href="https://www.curseforge.com/members/the_creative_master/projects" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.1 3.2c.5-.9 1.7-1 2.3-.2.5.7.2 1.6-.5 2-.8.5-1.9.2-2.3-.6-.2-.4-.1-.9.5-1.2Zm6.3 11.3c-1.4 2.4-4.4 3.7-7.2 2.9-3-.8-4.9-3.9-4.3-6.9.5-2.6 2.7-4.6 5.3-4.9 1-.1 1.5 1.3.5 1.7-1.9.7-3.1 2.6-2.7 4.6.4 2 2.3 3.3 4.3 2.9 1.5-.3 2.6-1.4 3-2.8.3-1 1.8-1 1.9.1 0 .8-.3 1.6-.8 2.4Z"/></svg>
-        CurseForge
-      </a>
-    </div>
-  </header>
-
-  <main id="top">
-    <!-- ================= HERO ================= -->
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <span class="eyebrow"><span class="dot"></span> All downloads live · Minecraft 26.3</span>
-          <h1 class="hero-title">Mods &amp; shaders<br />by <span class="accent">the_creative_master</span></h1>
-          <p class="hero-sub">
-            Two projects, one page, zero ad-sites. Grab <strong>Magik Wands</strong> (Fabric + NeoForge, one universal jar)
-            or <strong>Sonnet Shaders</strong> (Iris) straight from the official files — or head to CurseForge.
-          </p>
-          <div class="hero-actions">
-            <a class="btn gold" href="#downloads">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4l3.3 3.3V4a1 1 0 0 1 1-1Zm-8 15a1 1 0 0 1 1 1v1h14v-1a1 1 0 1 1 2 0v1.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20.5V19a1 1 0 0 1 1-1Z"/></svg>
-              Download files
-            </a>
-            <a class="btn ghost" href="https://www.curseforge.com/members/the_creative_master/projects" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v6a1 1 0 1 1-2 0V5.4l-8.3 8.3a1 1 0 0 1-1.4-1.4L18.6 4H15a1 1 0 0 1-1-1ZM5 5h5a1 1 0 1 1 0 2H5v12h12v-5a1 1 0 1 1 2 0v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg>
-              CurseForge profile
-            </a>
-          </div>
-          <div class="stats" role="list">
-            <div class="stat" role="listitem"><div class="num" data-stat="projects">2</div><div class="lab">Projects</div></div>
-            <div class="stat" role="listitem"><div class="num" data-stat="files">5</div><div class="lab">Files</div></div>
-            <div class="stat" role="listitem"><div class="num" data-stat="loaders">3</div><div class="lab">Mod loaders</div></div>
-            <div class="stat" role="listitem"><div class="num" data-stat="downloads">106</div><div class="lab">CF downloads</div></div>
-          </div>
-        </div>
-
-        <div class="hero-art">
-          <figure class="hero-card">
-            <img src="https://media.forgecdn.net/attachments/2061/649/2026-10-16_09-11-33-png.png"
-                 alt="Sonnet Shaders screenshot — sunset over a lake with reflective water"
-                 referrerpolicy="no-referrer" loading="eager" data-hero-img
-                 data-fallback="https://media.forgecdn.net/avatars/2117/707/639275695019409993.png" />
-            <figcaption class="hero-card-cap">
-              <div>
-                <div class="t">Sonnet Shaders</div>
-                <div class="s">Vanilla-style · Iris · MC 26.3</div>
-              </div>
-            </figcaption>
-          </figure>
-          <div class="hero-float one">
-            <span class="ic a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Zm0 2.3 6.6 3.7L12 11.7 5.4 8 12 4.3Z"/></svg></span>
-            <div><b>Magik Wands</b><span>Fabric + NeoForge</span></div>
-          </div>
-          <div class="hero-float two">
-            <span class="ic b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-2a7 7 0 1 1-2.05-4.95l-1.42 1.42A5 5 0 1 0 17 12h2a7 7 0 0 0-7-9Z"/></svg></span>
-            <div><b>Sonnet Shaders</b><span>Iris · MC 26.3</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= PROJECTS ================= -->
-    <section class="section" id="projects">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <h2>The projects</h2>
-            <p>Everything I've published. Artwork and screenshots are the official ones straight from CurseForge.</p>
-          </div>
-          <div class="side">Last updated Dec 2026</div>
-        </div>
-        <div class="projects" id="projectGrid"><!-- injected by app.js --></div>
-      </div>
-    </section>
-
-    <!-- ================= GALLERY ================= -->
-    <section class="section" id="gallery">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <h2>In game</h2>
-            <p>Real screenshots from the CurseForge project pages — no mockups.</p>
-          </div>
-          <div class="side">Click to open full size</div>
-        </div>
-        <div class="gallery-grid" id="galleryGrid"><!-- injected by app.js --></div>
-        <div class="gallery-note reveal">
-          <span class="gn-dot" aria-hidden="true"></span>
-          Magik Wands doesn't have any screenshots up yet — its card uses the project logo from CurseForge.
-          Sonnet Shaders shots are hosted on the official CurseForge CDN.
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= DOWNLOADS ================= -->
-    <section class="section" id="downloads">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <h2>Downloads</h2>
-            <p>Every released file. Jars go in <code>mods/</code>, shader zips go in <code>shaderpacks/</code>.</p>
-          </div>
-          <div class="side" id="fileCount"></div>
-        </div>
-
-        <div class="dl-panel reveal">
-          <div class="dl-toolbar" role="toolbar" aria-label="Filter downloads">
-            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All files</button>
-            <button class="filter-btn" type="button" data-filter="magik-wands" aria-pressed="false">Magik Wands</button>
-            <button class="filter-btn" type="button" data-filter="sonnet-shaders" aria-pressed="false">Sonnet Shaders</button>
-            <span class="right"></span>
-            <a class="btn ghost small" id="latestBoth" href="#" download>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4l3.3 3.3V4a1 1 0 0 1 1-1Zm-8 15a1 1 0 0 1 1 1v1h14v-1a1 1 0 1 1 2 0v1.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20.5V19a1 1 0 0 1 1-1Z"/></svg>
-              Latest Magik Wands
-            </a>
-          </div>
-
-          <div class="table-scroll">
-            <table class="dl-table" id="dlTable">
-              <thead>
-                <tr>
-                  <th scope="col">File</th>
-                  <th scope="col">Project</th>
-                  <th scope="col">Version</th>
-                  <th scope="col">Game</th>
-                  <th scope="col">Loaders</th>
-                  <th scope="col">Size</th>
-                  <th scope="col">Uploaded</th>
-                  <th scope="col"><span class="sr-only">Download</span></th>
-                </tr>
-              </thead>
-              <tbody><!-- injected by app.js --></tbody>
-            </table>
-          </div>
-        </div>
-
-        <p class="note reveal" id="sourceNote">
-          <strong>Where these come from:</strong> every button points at the official CurseForge-hosted file,
-          so what you get is always the current release.<span id="mirrorState"></span>
-        </p>
-      </div>
-    </section>
-
-    <!-- ================= INSTALL ================= -->
-    <section class="section" id="install">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <h2>How to install</h2>
-            <p>Minecraft 26.3 · Magik Wands on Fabric or NeoForge · Sonnet Shaders on Iris.</p>
-          </div>
-          <div class="side">Takes about 2 minutes</div>
-        </div>
-        <div class="steps">
-          <div class="step reveal">
-            <span class="n">01</span>
-            <h3>Magik Wands</h3>
-            <p>Use a Fabric <em>or</em> NeoForge 26.3 profile. Drop <code>Wands-1.0.0.jar</code> into your <code>mods</code> folder and launch. No Fabric API needed — the same jar runs on both loaders.</p>
-          </div>
-          <div class="step reveal">
-            <span class="n">02</span>
-            <h3>Sonnet Shaders</h3>
-            <p>Install Iris. Drop the shader <code>.zip</code> (don't unzip it) into <code>.minecraft/shaderpacks</code>, then pick Sonnet Shaders in <kbd>Options → Video Settings → Shader Packs</kbd>.</p>
-          </div>
-          <div class="step reveal">
-            <span class="n">03</span>
-            <h3>Keep it updated</h3>
-            <p>New versions land on CurseForge first and show up here automatically. Bookmark this page, or follow the project on CurseForge to get notified.</p>
-          </div>
-        </div>
-        <p class="note reveal">
-          <strong>Heads up:</strong> the Nuke Wand from Magik Wands really does delete your base. That's the wand working as intended.
-        </p>
-      </div>
-    </section>
-
-    <!-- ================= ELSEWHERE ================= -->
-    <section class="section" id="elsewhere">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div>
-            <h2>Elsewhere</h2>
-            <p>Prefer downloading from the source? Both projects live on CurseForge — that's where comments, updates and download counts happen.</p>
-          </div>
-        </div>
-        <div class="links-grid">
-          <a class="link-card reveal" href="https://www.curseforge.com/minecraft/mc-mods/magik-wands" target="_blank" rel="noopener">
-            <span class="lc-ic cf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.1 3.2c.5-.9 1.7-1 2.3-.2.5.7.2 1.6-.5 2-.8.5-1.9.2-2.3-.6-.2-.4-.1-.9.5-1.2Zm6.3 11.3c-1.4 2.4-4.4 3.7-7.2 2.9-3-.8-4.9-3.9-4.3-6.9.5-2.6 2.7-4.6 5.3-4.9 1-.1 1.5 1.3.5 1.7-1.9.7-3.1 2.6-2.7 4.6.4 2 2.3 3.3 4.3 2.9 1.5-.3 2.6-1.4 3-2.8.3-1 1.8-1 1.9.1 0 .8-.3 1.6-.8 2.4Z"/></svg></span>
-            <span><span class="lc-t">Magik Wands on CurseForge</span><br /><span class="lc-s">mc-mods · Fabric + NeoForge</span></span>
-            <span class="lc-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="link-card reveal" href="https://www.curseforge.com/minecraft/shaders/sonnet-shaders" target="_blank" rel="noopener">
-            <span class="lc-ic cf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.1 3.2c.5-.9 1.7-1 2.3-.2.5.7.2 1.6-.5 2-.8.5-1.9.2-2.3-.6-.2-.4-.1-.9.5-1.2Zm6.3 11.3c-1.4 2.4-4.4 3.7-7.2 2.9-3-.8-4.9-3.9-4.3-6.9.5-2.6 2.7-4.6 5.3-4.9 1-.1 1.5 1.3.5 1.7-1.9.7-3.1 2.6-2.7 4.6.4 2 2.3 3.3 4.3 2.9 1.5-.3 2.6-1.4 3-2.8.3-1 1.8-1 1.9.1 0 .8-.3 1.6-.8 2.4Z"/></svg></span>
-            <span><span class="lc-t">Sonnet Shaders on CurseForge</span><br /><span class="lc-s">shaders · Iris</span></span>
-            <span class="lc-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="link-card reveal" href="https://www.curseforge.com/members/the_creative_master/projects" target="_blank" rel="noopener">
-            <span class="lc-ic pr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-3.9 0-7 2-7 4.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1.5c0-2.5-3.1-4.5-7-4.5Z"/></svg></span>
-            <span><span class="lc-t">the_creative_master</span><br /><span class="lc-s">Author profile · all projects</span></span>
-            <span class="lc-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="link-card reveal" href="https://github.com/the-creative-master/TCM-s-Minecraft-Stuff" target="_blank" rel="noopener">
-            <span class="lc-ic gh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5Z"/></svg></span>
-            <span><span class="lc-t">Source on GitHub</span><br /><span class="lc-s">This website is open source</span></span>
-            <span class="lc-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="link-card reveal" href="https://www.curseforge.com/members/the_creative_master/projects" target="_blank" rel="noopener">
-            <span class="lc-ic cf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm-1.1 3.2c.5-.9 1.7-1 2.3-.2.5.7.2 1.6-.5 2-.8.5-1.9.2-2.3-.6-.2-.4-.1-.9.5-1.2Zm6.3 11.3c-1.4 2.4-4.4 3.7-7.2 2.9-3-.8-4.9-3.9-4.3-6.9.5-2.6 2.7-4.6 5.3-4.9 1-.1 1.5 1.3.5 1.7-1.9.7-3.1 2.6-2.7 4.6.4 2 2.3 3.3 4.3 2.9 1.5-.3 2.6-1.4 3-2.8.3-1 1.8-1 1.9.1 0 .8-.3 1.6-.8 2.4Z"/></svg></span>
-            <span><span class="lc-t">All CurseForge projects</span><br /><span class="lc-s">106 downloads and counting</span></span>
-            <span class="lc-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="link-card reveal" href="#downloads">
-            <span class="lc-ic pr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4l3.3 3.3V4a1 1 0 0 1 1-1Zm-8 15a1 1 0 0 1 1 1v1h14v-1a1 1 0 1 1 2 0v1.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20.5V19a1 1 0 0 1 1-1Z"/></svg></span>
-            <span><span class="lc-t">Download from this site</span><br /><span class="lc-s">All files, one table</span></span>
-            <span class="lc-arrow" aria-hidden="true">↓</span>
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <span>© <span id="year">2026</span> the_creative_master · Not affiliated with Mojang or Microsoft.</span>
-        <div class="footer-links">
-          <a href="https://www.curseforge.com/members/the_creative_master/projects" target="_blank" rel="noopener">CurseForge</a>
-          <a href="https://github.com/the-creative-master/TCM-s-Minecraft-Stuff" target="_blank" rel="noopener">GitHub</a>
-          <a href="#top">Back to top ↑</a>
-        </div>
-      </div>
-      <p class="footer-note">
-        Magik Wands and Sonnet Shaders are free downloads published on CurseForge. Project artwork and screenshots
-        belong to their respective CurseForge project pages.
+  <main class="page">
+    <header class="head">
+      <h1>TCM's <span>Minecraft</span> Stuff</h1>
+      <p>
+        Mods and shaders by <strong>the_creative_master</strong>.
+        Everything lives on <a href="https://www.curseforge.com/members/the_creative_master/projects" target="_blank" rel="noopener">CurseForge</a> — pick one.
       </p>
-    </div>
-  </footer>
+    </header>
 
-  <script src="js/app.js" defer></script>
+    <section class="cards">
+      <!-- Magik Wands -->
+      <article class="card">
+        <a class="card-art is-logo"
+           href="https://www.curseforge.com/minecraft/mc-mods/magik-wands"
+           target="_blank" rel="noopener"
+           aria-label="Magik Wands on CurseForge">
+          <img src="https://media.forgecdn.net/avatars/2265/892/639318998673948569.png"
+               alt="Magik Wands logo" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="badge">Mod</span>
+        </a>
+        <div class="card-body">
+          <h2>Magik Wands</h2>
+          <p class="tag">20 wands. One insane crafting chain. Zero chill.</p>
+          <p>
+            A survival magic mod with 20 wands — TNT, withers, ender dragons, lightning — each one
+            locked behind a proper progression chain.
+          </p>
+          <ul class="tags">
+            <li>Minecraft 26.3</li>
+            <li>Fabric + NeoForge</li>
+            <li>Magic</li>
+          </ul>
+          <div class="actions">
+            <a class="btn" href="https://www.curseforge.com/minecraft/mc-mods/magik-wands" target="_blank" rel="noopener">
+              Download on CurseForge
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v6a1 1 0 1 1-2 0V5.4l-8.3 8.3a1 1 0 0 1-1.4-1.4L18.6 4H15a1 1 0 0 1-1-1ZM5 5h5a1 1 0 1 1 0 2H5v12h12v-5a1 1 0 1 1 2 0v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg>
+            </a>
+            <a class="link-plain" href="https://www.curseforge.com/minecraft/mc-mods/magik-wands/files/all" target="_blank" rel="noopener">All files</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Sonnet Shaders -->
+      <article class="card">
+        <a class="card-art"
+           href="https://www.curseforge.com/minecraft/shaders/sonnet-shaders"
+           target="_blank" rel="noopener"
+           aria-label="Sonnet Shaders on CurseForge">
+          <img src="https://media.forgecdn.net/attachments/2061/649/2026-10-16_09-11-33-png.png"
+               alt="Sonnet Shaders screenshot" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="badge badge-gold">Shader pack</span>
+        </a>
+        <div class="card-body">
+          <h2>Sonnet Shaders</h2>
+          <p class="tag">Vanilla-style, but make it gorgeous.</p>
+          <p>
+            A light Iris shader pack: real dynamic shadows, clear reflective water, warm lighting —
+            and the vanilla sky and clouds left exactly as they are.
+          </p>
+          <ul class="tags">
+            <li>Minecraft 26.3</li>
+            <li>Iris</li>
+            <li>Vanilla</li>
+          </ul>
+          <div class="actions">
+            <a class="btn gold" href="https://www.curseforge.com/minecraft/shaders/sonnet-shaders" target="_blank" rel="noopener">
+              Download on CurseForge
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v6a1 1 0 1 1-2 0V5.4l-8.3 8.3a1 1 0 0 1-1.4-1.4L18.6 4H15a1 1 0 0 1-1-1ZM5 5h5a1 1 0 1 1 0 2H5v12h12v-5a1 1 0 1 1 2 0v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg>
+            </a>
+            <a class="link-plain" href="https://www.curseforge.com/minecraft/shaders/sonnet-shaders/files/all" target="_blank" rel="noopener">All files</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <footer class="foot">
+      <a href="https://www.curseforge.com/members/the_creative_master/projects" target="_blank" rel="noopener">CurseForge profile</a>
+      <span>·</span>
+      <a href="https://github.com/the-creative-master/TCM-s-Minecraft-Stuff" target="_blank" rel="noopener">GitHub</a>
+      <span class="muted">· not affiliated with Mojang or Microsoft</span>
+    </footer>
+  </main>
 </body>
 </html>
